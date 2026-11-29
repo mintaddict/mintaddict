@@ -41,7 +41,7 @@
             "key": "PKGS   ",
             "keyColor": "38;5;5",
             "type": "packages",
-            "format": "{11}"
+            "format": ""
         },
         {
             "key": "SHELL  ",
