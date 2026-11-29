@@ -1,0 +1,37 @@
+schema_version = 1
+
+[browser]
+accessed_column_width = 156
+always_show_status_bar = true
+always_show_tab_bar = false
+background_opacity = 0.75
+chooser_directories_first = true
+chooser_hidden_last = false
+chooser_sort_by = "modified"
+chooser_sort_descending = true
+chooser_view_mode = "grid"
+corner_radius_scale = 0.0
+created_column_width = 156
+directories_first = true
+grid_icon_size = 128
+group_column_width = 128
+hidden_last = false
+modified_column_width = 257
+name_column_width = 1307
+owner_column_width = 128
+permissions_column_width = 112
+preview_width = 800
+reduce_animations = true
+remember_folder_views = true
+show_close_buttons = false
+show_hidden = true
+show_network = false
+show_preview = false
+sidebar_width = 240
+size_column_width = 118
+sort_by = "modified"
+sort_descending = true
+switch_to_new_tab = false
+type_column_width = 152
+typing_mode = "typeahead"
+view_mode = "grid"
