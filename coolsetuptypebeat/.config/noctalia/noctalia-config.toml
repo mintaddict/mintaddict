@@ -1,0 +1,269 @@
+[accessibility]
+ui_scale = 1.5000000149011612
+
+[bar.default]
+capsule_group = []
+capsule_radius = 0
+capsule_thickness = 0.99999998137354851
+center = [ "date", "clock" ]
+end = [ "media", "tray", "notifications", "network", "bluetooth", "volume" ]
+font_family = "GoMono Nerd Font"
+font_weight = 600
+hover_highlight = false
+margin_ends = 0
+padding = 10
+radius = 0
+scale = 1.4000000134110451
+start = [ "workspaces", "active_window" ]
+thickness = 30
+widget_spacing = 10
+
+[bluetooth]
+connection_notifications = true
+
+[calendar]
+
+[control_center]
+shortcuts = []
+show_session_button = false
+sidebar = "full"
+width = 800
+
+    [control_center.calendar]
+    show_events_card = false
+    show_week_numbers = true
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+background_opacity = 0.74999998323619366
+cross_axis_padding = 0
+icon_size = 50
+item_spacing = 0
+main_axis_padding = 8
+margin_edge = 20
+radius = 0
+reserve_space = false
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = false
+    timeout = 300.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = false
+    timeout = 660.0
+
+[lockscreen]
+transition = [ "melt" ]
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-1"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+offset_x = 8
+scale = 1.2500000111758709
+
+[osd]
+enabled = false
+
+[plugins]
+enabled = [ "vn1k/cursor" ]
+
+[shell]
+avatar_path = "/your/avatar/directory/here/avatar.png"
+circular_avatar = false
+corner_radius_scale = 0.0
+date_format = "%Y-%m-%d (%A)"
+font_family = "GoMono Nerd Font"
+lang = "en"
+polkit_agent = true
+settings_window_translucent = true
+show_close_buttons = false
+time_format = "{:%H:%M:%S}"
+
+    [shell.launcher]
+    default_view = "all"
+    show_navigation_labels = false
+    show_session_button = false
+
+    [shell.panel]
+    control_center_placement = "floating"
+    control_center_position = "center"
+    session_placement = "floating"
+    session_position = "center"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.screen_corners]
+    size = 1
+
+    [shell.screenshot]
+    confirm_region = true
+    region_border_width = 3.0
+    region_dim_opacity = 0.4999999888241291
+    remember_last_region = true
+    save_to_file = false
+
+    [shell.session]
+    grid_columns = 2
+    show_shortcuts = false
+
+        [[shell.session.actions]]
+        action = "lock"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "1"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "lock_and_suspend"
+        countdown_seconds = 0.0
+        enabled = false
+        shortcut = "3"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "4"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "5"
+        variant = "destructive"
+
+[system.monitor]
+cpu_poll_seconds = 1
+disk_poll_seconds = 1
+gpu_poll_seconds = 1
+memory_poll_seconds = 1
+network_poll_seconds = 1
+
+[theme]
+builtin = "Kanagawa"
+community_palette = "Shien"
+mode = "dark"
+pure_black_dark = true
+source = "community"
+wallpaper_scheme = "m3-rainbow"
+
+    [theme.templates]
+    enable_builtin_templates = false
+    enable_community_templates = false
+
+[wallpaper]
+directory = "/your/wallpaper/directory/here/wall.png"
+transition = [ "melt" ]
+
+    [wallpaper.default]
+    path = "/your/wallpaper/directory/here/wall.png"
+
+    [wallpaper.last]
+    path = "/your/wallpaper/directory/here/wall.png"
+
+    [wallpaper.monitors.DP-1]
+    path = "/your/wallpaper/directory/here/wall.png"
+
+[widget.active_window]
+color = "#CCCCCC"
+max_length = 400
+
+[widget.clock]
+color = "#CCCCCC"
+format = "{:%H:%M:%S}"
+
+[widget.date]
+color = "secondary"
+format = "%Y-%m-%d"
+
+[widget.media]
+enabled = false
+
+[widget.network]
+show_label = false
+vpn_status = "hidden"
+
+[widget.tray]
+color = "#CCCCCC"
+scale = 1.2
+
+[widget.volume]
+mute_color = "#D9412F"
+show_label = false
+
+[widget.workspaces]
+empty_color = "#505050"
+focused_color = "secondary"
+focused_output_only = true
+occupied_color = "#CCCCCC"
+style = "minimal"
+
+[backdrop]
+enabled = true
+blur_intensity = 0.5
+tint_intensity = 0.3
