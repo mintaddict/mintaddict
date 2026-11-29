@@ -1,0 +1,217 @@
+[include]
+files = []
+
+[general]
+autostart = ["example1", "example2"]
+xwayland = true
+show_cheatsheet = false
+
+[appearance]
+prefer_no_csd = true
+border_width = 3
+corner_radius = 0
+
+[colors.border]
+#focused = "#6e56af" # gentoo purple
+#focused = "#947fff" # blueish purple
+focused = "#ffc87f" # niri border active color
+#focused = "cccccc" # white
+unfocused = "#505050"
+
+[overview]
+background_blur = true
+workspace_wallpaper = false
+shortcuts = false
+
+[colors.overview]
+workspace_background = "#00000000"
+
+[environment]
+QT_QPA_PLATFORMTHEME = "qt6ct"
+QT_QPA_PLATFORM = "wayland"
+
+[output.DP-1]
+mode = "1920x1080@100.000"
+position = [0, 0]
+scale = 1
+vrr = "fullscreen"
+min_workspaces = 7
+
+[appearance.blur]
+radius = 3
+
+[input]
+middle_click_paste = false
+
+[input.mouse]
+natural_scroll = false
+left_handed = false
+accel_profile = "flat"
+sensitivity = 0.0
+
+[input.keyboard]
+numlock_toggle = true
+
+[keybinds]
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+C" = { action = "spawn kwrite ~/.config/umbriel/config.toml" }
+"Mod+S" = { action = "spawn noctalia msg settings-toggle" }
+"Mod+A" = { action = "spawn noctalia msg panel-toggle control-center" }
+"Mod+K" = { action = "spawn kwrite", repeat = false }
+"Mod+B" = { action = "spawn helium --password-store=basic" }
+"Mod+P" = { action = "spawn helium --password-store=basic --incognito" }
+"Mod+N" = { action = "spawn flatpak run com.notesnook.Notesnook" }
+"Mod+E" = { action = "spawn luciole" }
+"Mod+O" = { action = "spawn obs" }
+"Mod+Slash" = { action = "spawn pavucontrol" }
+"Mod+Z" = { action = "spawn mpv --shuffle --loop-playlist=inf /mnt/Storage/Music*" }
+"Mod+J" = { action = "spawn ~/.local/bin/jphl" }
+"Mod+Shift+J" = { action = "spawn ~/.local/bin/jplu" }
+"Mod+L" = { action = "spawn ~/.local/bin/quicklaunch" }
+"Mod+Apostrophe" = { action = "spawn gnome-calculator" }
+"Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper" }
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region" }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard" }
+"Mod+Tab" = { action = "window-focus-last" }
+"Mod+G" = { action = "spawn kwrite '/mnt/Storage/Documents/gentoo systemwide upd8ing.txt'" }
+"Mod+Backspace" = { action = "spawn noctalia msg panel-toggle session" }
+
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+Alt+Left" = "column-move-left"
+"Mod+Alt+Down" = "window-move-down"
+"Mod+Alt+Up" = "window-move-up"
+"Mod+Alt+Right" = "column-move-right"
+
+"Mod+Comma" = { action = "window-toggle-floating", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+BracketLeft" = "window-consume-left"
+"Mod+BracketRight" = "window-consume-right"
+"Mod+Ctrl+BracketLeft" = "window-consume-from-left"
+"Mod+Ctrl+BracketRight" = "window-consume-from-right"
+
+"Mod+WheelUp" = { action = "workspace-previous" }
+"Mod+WheelDown" = { action = "workspace-next" }
+"Mod+W" = { action = "overview-toggle", repeat = false }
+
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+
+[layout]
+extent_presets = [0.333, 0.5, 0.667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_underfull_strip = false
+
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+default_floating = false
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+[[window_rule]]
+match.app_id = "^vesktop$"
+default_workspace = 2
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "Notesnook"
+default_workspace = 3
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "pavucontrol"
+default_floating = true
+default_floating_size_px = { width = 1200, height = 800 }
+
+[[window_rule]]
+match.app_id = "steam"
+default_workspace = 6
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "photopea"
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "obs"
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "Calculator"
+default_floating = true
+default_floating_size_px = { width = 400, height = 600 }
+
+[[window_rule]]
+match.app_id = "dev.noctalia.luciole-chooser"
+default_floating = true
+default_floating_size_px = { width = 1250, height = 850 }
+
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+blur = true
+blur_ignore_alpha = 0.5
+blur_popups = true
+
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
+blur_optimized = false
