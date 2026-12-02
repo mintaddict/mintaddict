@@ -3,7 +3,6 @@
 ![](https://wrath.s-ul.eu/1lKextoc)
 
 # Minimal Umbriel + Noctalia setup (Gentoo OpenRC) 👁️‍🗨️💜
-tut vid placeholder
 
 ### my programs of choice
 - browser: Helium
