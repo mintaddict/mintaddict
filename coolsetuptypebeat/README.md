@@ -6,7 +6,7 @@
 
 ### my programs of choice
 - browser: Helium
-- editor: KWrite
+- editor: Micro
 - file manager: Luciole
 - image viewer: qView
 - media player: mpv
