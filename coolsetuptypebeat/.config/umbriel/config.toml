@@ -56,10 +56,9 @@ numlock_toggle = true
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+C" = { action = "spawn kwrite ~/.config/umbriel/config.toml" }
+"Mod+C" = { action = "spawn kitty micro ~/.config/umbriel/config.toml" }
 "Mod+S" = { action = "spawn noctalia msg settings-toggle" }
 "Mod+A" = { action = "spawn noctalia msg panel-toggle control-center" }
-"Mod+K" = { action = "spawn kwrite", repeat = false }
 "Mod+B" = { action = "spawn helium --password-store=basic" }
 "Mod+P" = { action = "spawn helium --password-store=basic --incognito" }
 "Mod+N" = { action = "spawn flatpak run com.notesnook.Notesnook" }
@@ -75,7 +74,7 @@ numlock_toggle = true
 "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region" }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard" }
 "Mod+Tab" = { action = "window-focus-last" }
-"Mod+G" = { action = "spawn kwrite '/mnt/Storage/Documents/gentoo systemwide upd8ing.txt'" }
+"Mod+G" = { action = "spawn kitty micro '/mnt/Storage/Documents/gentoo systemwide upd8ing.txt'" }
 "Mod+Backspace" = { action = "spawn noctalia msg panel-toggle session" }
 
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
